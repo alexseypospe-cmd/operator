@@ -47,7 +47,7 @@ public class Main {
         else {
             System.out.println("Если возраст ребенка равен "+childAge+" то ему можно кататься без сопровождения взрослого.");
         }
-        // задание 6
+        //  задание 6
         int placeVan =40;
         if (placeVan < 60){
             System.out.println("В вагоне есть сидячие  места");
